@@ -119,10 +119,10 @@ Any disputes arising from these terms or your use of our services shall be resol
     title: "12. Contact Information",
     content: `If you have any questions about these Terms of Service, please contact us at:
 
-Email: legal@infiner.ai
+Email: andrescreation1@gmail.com
 Address: 123 AI Boulevard, Suite 400, San Francisco, CA 94105
 
-For general support inquiries, please visit our documentation or contact support@infiner.ai.`,
+For general support inquiries, please visit our documentation or contact andrescreation1@gmail.com.`,
   },
 ]
 
@@ -165,7 +165,11 @@ export default function TermsPage() {
               <div className="mt-12 pt-8 border-t border-border/50">
                 <p className="text-sm text-muted-foreground">
                   By using Infiner, you acknowledge that you have read, understood, and agree to be bound by these Terms
-                  of Service. See also our{" "}
+                  of Service. Contact us at{" "}
+                  <a href="mailto:andrescreation1@gmail.com" className="text-primary hover:underline">
+                    andrescreation1@gmail.com
+                  </a>
+                  . See also our{" "}
                   <Link href="/privacy" className="text-primary hover:underline">
                     Privacy Policy
                   </Link>

@@ -12,10 +12,10 @@ import { Twitter, Linkedin, Github, ArrowRight, Sparkles, Target, Users, Zap } f
 
 const teamMembers = [
   {
-    name: "Sarah Chen",
+    name: "Andre",
     role: "Co-Founder & CEO",
     bio: "Former ML Lead at Google Brain. PhD in Computer Science from Stanford.",
-    image: "/professional-asian-woman-ceo-headshot.jpg",
+    image: "/professional-man-suit-headshot.png",
     social: {
       twitter: "#",
       linkedin: "#",

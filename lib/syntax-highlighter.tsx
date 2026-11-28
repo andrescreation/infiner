@@ -211,6 +211,7 @@ const TOKEN_COLORS: Record<Token["type"], string> = {
 
 interface SyntaxHighlighterProps {
   code: string
+  language?: string
   className?: string
 }
 

@@ -61,9 +61,9 @@ We're continuing to push the boundaries of what's possible. Our next focus areas
 Stay tuned for more technical deep-dives into our infrastructure.
     `,
     author: {
-      name: "Sarah Chen",
-      role: "Chief Technology Officer",
-      avatar: "/professional-woman-headshot.png",
+      name: "Andre",
+      role: "Co-Founder & CEO",
+      avatar: "/professional-man-suit-headshot.png",
     },
     category: "Engineering",
     publishedAt: "2024-12-15",

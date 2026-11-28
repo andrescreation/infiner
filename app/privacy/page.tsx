@@ -94,7 +94,7 @@ You may request deletion of your data at any time, subject to legal retention re
 
 **Restriction:** Request restriction of processing in certain circumstances.
 
-To exercise these rights, contact us at privacy@infiner.ai.`,
+To exercise these rights, contact us at andrescreation1@gmail.com.`,
   },
   {
     title: "8. International Data Transfers",
@@ -126,7 +126,7 @@ You can control cookies through your browser settings. Disabling certain cookies
     title: "10. Children's Privacy",
     content: `Our services are not directed to children under 13 (or 16 in certain jurisdictions). We do not knowingly collect personal information from children.
 
-If you believe we have collected information from a child, please contact us immediately at privacy@infiner.ai, and we will take steps to delete such information.`,
+If you believe we have collected information from a child, please contact us immediately at andrescreation1@gmail.com, and we will take steps to delete such information.`,
   },
   {
     title: "11. Changes to This Policy",
@@ -142,9 +142,9 @@ Your continued use of our services after changes become effective constitutes ac
     title: "12. Contact Us",
     content: `If you have questions about this Privacy Policy or our data practices, please contact us:
 
-**Privacy Inquiries:** privacy@infiner.ai
+**Privacy Inquiries:** andrescreation1@gmail.com
 
-**Data Protection Officer:** dpo@infiner.ai
+**Data Protection Officer:** andrescreation1@gmail.com
 
 **Mailing Address:**
 Infiner, Inc.
@@ -205,7 +205,11 @@ export default function PrivacyPage() {
 
               <div className="mt-12 pt-8 border-t border-border/50">
                 <p className="text-sm text-muted-foreground">
-                  By using Infiner, you acknowledge that you have read and understood this Privacy Policy. See also our{" "}
+                  By using Infiner, you acknowledge that you have read and understood this Privacy Policy. For any privacy questions, email{" "}
+                  <a href="mailto:andrescreation1@gmail.com" className="text-primary hover:underline">
+                    andrescreation1@gmail.com
+                  </a>
+                  . See also our{" "}
                   <Link href="/terms" className="text-primary hover:underline">
                     Terms of Service
                   </Link>
