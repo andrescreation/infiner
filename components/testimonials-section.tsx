@@ -6,8 +6,8 @@ const testimonials = [
   {
     body: "Switched from OpenAI direct to Infiner and our latency dropped by 40%. The model routing is incredibly smart.",
     author: {
-      name: "Sarah Chen",
-      handle: "sarahchen_dev",
+      name: "Sophia Lin",
+      handle: "sophialin_dev",
       role: "CTO at Stackwise",
       imageUrl: "/professional-asian-woman-headshot.jpg",
     },
@@ -86,7 +86,9 @@ const testimonials = [
   },
 ]
 
-function TestimonialCard({ testimonial }: { testimonial: (typeof testimonials)[0] }) {
+type Testimonial = (typeof testimonials)[number]
+
+function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
   return (
     <figure className="rounded-xl bg-surface-testimonial border border-primary/10 p-6 mb-4">
       <blockquote className="text-muted-foreground text-sm leading-relaxed">
@@ -115,7 +117,7 @@ function ScrollingColumn({
   direction = "up",
   duration = 25,
 }: {
-  testimonials: (typeof testimonials)[0][]
+  testimonials: Testimonial[]
   direction?: "up" | "down"
   duration?: number
 }) {

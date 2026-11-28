@@ -123,9 +123,15 @@ export function Footer() {
             <Link href="/" className="inline-block mb-4">
               <Image src="/infiner-logo.svg" alt="Infiner" width={120} height={28} />
             </Link>
-            <p className="text-sm text-muted-foreground max-w-[200px]">
+            <p className="text-sm text-muted-foreground max-w-[200px] mb-3">
               Infinitely scaleable inference for modern applications.
             </p>
+            <a
+              href="mailto:andrescreation1@gmail.com"
+              className="text-xs text-primary hover:underline inline-block"
+            >
+              andrescreation1@gmail.com
+            </a>
           </div>
 
           {/* Link columns */}

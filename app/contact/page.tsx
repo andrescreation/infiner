@@ -397,7 +397,11 @@ export default function ContactPage() {
             Not ready for a demo?{" "}
             <Link href="/signup" className="text-primary hover:underline font-medium">
               Start with Developer plan
-            </Link>
+            </Link>{" "}
+            or email us directly at{" "}
+            <a href="mailto:andrescreation1@gmail.com" className="text-primary hover:underline font-medium">
+              andrescreation1@gmail.com
+            </a>
           </p>
         </div>
       </div>
